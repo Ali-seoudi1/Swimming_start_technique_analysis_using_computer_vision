@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Analysis Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Comparison Result</h1>
+        <h2>Reference Frame</h2>
+        <img src="{{ url_for('static', filename=ref_image) }}" width="600">
+
+        <h2>Your Closest Matching Frame</h2>
+        <img src="{{ url_for('static', filename=user_image) }}" width="600">
+
+        <br><br>
+        <button onclick="window.location.href='/analysis'">Analyze your mistakes</button>
+    </div>
+</body>
+</html>
